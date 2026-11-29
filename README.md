@@ -109,7 +109,6 @@ This repository is a sample iOS application implemented in Swift, based on the d
   - CI/CD with Xcode Cloud
   - Automatic generation of boilerplate code with [Sourcery](https://github.com/krzysztofzablocki/Sourcery)
   - Static analysis of unused code with [Periphery](https://github.com/peripheryapp/periphery)
-  - Management of library updates with [Renovate](https://github.com/renovatebot/renovate) ([Dashboard Issue](https://github.com/suguruTakahashi-1234/fia-practical-sample/issues/38))
   - Documentation as Code initiative with [Swift-DocC](https://www.swift.org/documentation/docc/)
   - Hosting of [Swift-DocC](https://www.swift.org/documentation/docc/) with GitHub Actions
 - **Library Management**

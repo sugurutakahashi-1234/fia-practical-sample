@@ -109,7 +109,6 @@
   - Xcode Cloud による CI/CD
   - [Sourcery](https://github.com/krzysztofzablocki/Sourcery) によるボイラープレートコードの自動生成
   - [Periphery](https://github.com/peripheryapp/periphery) による不要なコードの静的解析
-  - [Renovate](https://github.com/renovatebot/renovate) によるライブラリのアップデートの管理（[ダッシュボード Issue](https://github.com/suguruTakahashi-1234/fia-practical-sample/issues/38)）
   - [Swift-DocC](https://www.swift.org/documentation/docc/) による Documentation as Code の取り組み
   - GitHub Actions による [Swift-DocC](https://www.swift.org/documentation/docc/) の Hosting
 - **ライブラリ管理**

@@ -53,9 +53,6 @@
          location = "group:Mintfile">
       </FileRef>
       <FileRef
-         location = "group:renovate.json5">
-      </FileRef>
-      <FileRef
          location = "group:CODE_OF_CONDUCT.md">
       </FileRef>
       <FileRef
