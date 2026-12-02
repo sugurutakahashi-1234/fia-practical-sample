@@ -132,7 +132,7 @@ $ cd fia-practical-sample
 
 ### Setup
 
-The following `make setup` command will apply the settings in [Mint](https://github.com/yonaskolb/Mint) and [githooks](https://git-scm.com/docs/githooks) and open `. xcworkspace` and Xcode will be launched.
+The following `make setup` command will apply the settings in [Mint](https://github.com/yonaskolb/Mint) and [githooks](https://git-scm.com/docs/githooks) and open `.xcworkspace` and Xcode will be launched.
 
 ```shell
 $ make setup
