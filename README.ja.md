@@ -60,7 +60,7 @@
 ![macOS](https://img.shields.io/badge/macOS-14.4.1+-brightgreen?logo=macos)
 ![Xcode](https://img.shields.io/badge/Xcode-15.3-brightgreen?logo=xcode)
 ![Swift](https://img.shields.io/badge/Swift-5.10-brightgreen?logo=swift)
-![npm](https://img.shields.io/badge/npm-10.5.0+-brightgreen?logo=npm)
+![npm](https://img.shields.io/badge/npm-10.5.1+-brightgreen?logo=npm)
 
 - macOS
   - 14.4.1 or Later
@@ -91,7 +91,7 @@
 
 - **アーキテクチャ**
   -  Clean Architecture の設計概念をベースにした [Framework-Independent Architecture (FIA)](https://github.com/suguruTakahashi-1234/framework-independent-architecture) の適応
-  - Swfit Package Manager によるマルチモジュール、マルチプロジェクト構成
+  - Swift Package Manager によるマルチモジュール、マルチプロジェクト構成
 - **テスト**
   - [swift-testing](https://github.com/apple/swift-testing) によるテストコードの記述
   - [Mockolo](https://github.com/uber/mockolo) でのテスト用 Mock の自動生成
@@ -99,7 +99,7 @@
   - TestPlan による多言語テスト対応
   - XCUITest による UI テスト
 - **Swift 6 対応**
-  - Swift Concurrency Cheacking の Complete 対応
+  - Swift Concurrency Checking の Complete 対応
   - protocol の `any` / `some` 対応
     - `any protocol` は使わず、すべて `some protocol` として実装
 - **新しい技術への挑戦**
@@ -112,8 +112,8 @@
   - [Swift-DocC](https://www.swift.org/documentation/docc/) による Documentation as Code の取り組み
   - GitHub Actions による [Swift-DocC](https://www.swift.org/documentation/docc/) の Hosting
 - **ライブラリ管理**
-  - Swfit Package Manager
-  - [Mint](https://github.com/yonaskolb/Mint) (Swfit Package Manager 経由での導入)
+  - Swift Package Manager
+  - [Mint](https://github.com/yonaskolb/Mint) (Swift Package Manager 経由での導入)
 
 ### Architecture
 

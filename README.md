@@ -60,7 +60,7 @@ This repository is a sample iOS application implemented in Swift, based on the d
 ![macOS](https://img.shields.io/badge/macOS-14.4.1+-brightgreen?logo=macos)
 ![Xcode](https://img.shields.io/badge/Xcode-15.3-brightgreen?logo=xcode)
 ![Swift](https://img.shields.io/badge/Swift-5.10-brightgreen?logo=swift)
-![npm](https://img.shields.io/badge/npm-10.5.0+-brightgreen?logo=npm)
+![npm](https://img.shields.io/badge/npm-10.5.1+-brightgreen?logo=npm)
 
 - macOS
   - 14.4.1 or Later
